@@ -4,5 +4,5 @@
 
 [QGIS](http://www.qgis.org/)とgithubアカウントさえあれば、誰でも参加できます。
 
-* [Japan City Plansって何？](What_is_jcp_maps)
+* [Japan City Plansって何？](Japan City Plansって何？)
 
