@@ -2,5 +2,7 @@
 
 ![トップ画像](wiki/images/himeji.jpg)
 
+[QGIS](http://www.qgis.org/)とgithubアカウントさえあれば、誰でも参加できます。
 
-誰でも参加できます。
+* [Japan City Plansって何？]
+
